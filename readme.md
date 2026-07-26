@@ -1,14 +1,14 @@
-# Spin-Squeezed States Notebook
+# Squeezed Spin States Notebook
 
-This repository contains an introductory computational notebook on spin-squeezed states:
+This repository contains an introductory computational notebook on squeezed spin states:
 
-- [`spin_squeezed_states_gentle_introduction.ipynb`](spin_squeezed_states_gentle_introduction.ipynb)
+- [`squeezed_spin_states_gentle_introduction.ipynb`](squeezed_spin_states_gentle_introduction.ipynb)
 
 ## Prompt used to create the notebook
 
 The notebook was created from the following prompt:
 
-> Using *Kitagawa and Ueda (1993), “Squeezed spin states”* as the primary reference, create an `.ipynb` notebook that gently introduces students to spin-squeezed states. Include static and dynamic plots demonstrating how squeezed spin states are generated from coherent spin states. End with an introduction to their application in optical atomic clocks.
+> Using *Kitagawa and Ueda (1993), “Squeezed spin states”* as the primary reference, create an `.ipynb` notebook that gently introduces students to squeezed spin states. Include static and dynamic plots demonstrating how squeezed spin states are generated from coherent spin states. End with an introduction to their application in optical atomic clocks.
 
 The reference supplied with the prompt was:
 
